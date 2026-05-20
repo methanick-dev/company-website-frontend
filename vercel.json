@@ -17,9 +17,6 @@
     }
   ],
   "env": {
-    "VITE_API_URL": {
-      "type": "plaintext",
-      "value": "https://company-website-api.vercel.app/api"
-    }
+    "VITE_API_URL": "https://company-website-api.onrender.com/api"
   }
 }
